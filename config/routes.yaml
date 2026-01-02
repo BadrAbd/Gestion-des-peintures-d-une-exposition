@@ -1,0 +1,27 @@
+controllers:
+    resource: ../src/Controller/
+    type: attribute
+
+index:
+  path: /
+  controller: App\Controller\Controller::index
+
+ajout:
+  path: /ajout
+  controller: App\Controller\Controller::ajout
+
+ajoutPeinture :
+    path : /ajoutPeinture
+    controller : App\Controller\Controller::ajoutPeinture
+
+modifier :
+    path : /modifier/{id}
+    controller : App\Controller\Controller::modifier
+
+modifierPeinture :
+    path : /modifierPeinture
+    controller : App\Controller\Controller::modifierPeinture
+
+supprimer :
+    path : /supprimer/{id}
+    controller : App\Controller\Controller::supprimer
